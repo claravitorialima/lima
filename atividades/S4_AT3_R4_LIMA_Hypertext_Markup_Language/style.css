@@ -1,0 +1,47 @@
+body { /* significa que é o corpo da página */
+  margin: 20px; /* significa que é a margem da página */
+  font-family: Arial; /* significa que é a fonte da página */
+  background: white; /* significa que é a cor de fundo da página */
+  color: black; /* significa que é a cor do texto da página */
+}
+
+h1 { /* significa que é o cabeçalho da página */
+  text-align: center; /* significa que é o alinhamento do cabeçalho da página */
+  color: black; /* significa que é a cor do cabeçalho da página */
+  background: white; /* significa que é a cor de fundo do cabeçalho da página */
+  padding: 15px; /* significa que é o preenchimento do cabeçalho da página */
+}
+
+h2, 
+dt { /* h2 - significa que é um subtítulo da página. dt - significa que é um termo da lista de definição */
+  color: black;
+}
+
+table { /* significa que é uma tabela */
+  border-collapse: collapse; /* significa que é a forma de exibir as bordas da tabela */
+  background: white; /* significa que é a cor de fundo da tabela */
+  margin-bottom: 20px; /* significa que é a margem inferior da tabela */
+}
+
+th,
+td { /* th - significa que é um cabeçalho da tabela. td - significa que é uma célula da tabela */
+  border: 1px solid black; /* significa que é a borda da célula da tabela */
+  padding: 8px; /* significa que é o preenchimento da célula da tabela */
+}
+
+th { /* significa que é um cabeçalho da tabela */
+  background: white; /* significa que é a cor de fundo do cabeçalho da tabela */
+  color: black; /* significa que é a cor do cabeçalho da tabela */
+}
+
+tr:nth-child(even) { /* significa que é uma linha da tabela */
+  background: white;
+}
+
+.estoque { /* significa que é uma classe da tabela */
+  color: black;
+}
+
+img { /* significa que é uma imagem */
+  max-width: 100px;
+}

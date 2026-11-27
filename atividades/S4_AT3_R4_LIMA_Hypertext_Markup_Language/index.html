@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR"> 
+<head> <!-- significa que é o cabeçalho da página -->
+    <meta charset="UTF-8">
+    <title>Loja Esportiva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> <!-- significa que é o corpo da página -->
+
+    <h1>Catálogo de Produtos para Loja de Artigos Esportivos</h1> 
+
+    <h2>Categorias</h2> <!-- significa que é um subtítulo da página -->
+
+    <ul> <!-- significa que é uma lista não ordenada -->
+        <li>Corrida <!-- significa que é um item da lista -->
+            <ul>
+                <li>Tênis</li>
+                <li>Roupas</li>
+            </ul>
+        </li>
+        <li>Academia <!-- significa que é um item da lista -->
+            <ul>
+                <li>Halteres</li>
+                <li>Luvas</li>
+            </ul>
+        </li>
+        <li>Esportes
+            <ul>
+                <li>Futebol</li>
+                <li>Basquete</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>Como comprar</h2> <!-- significa que é um subtítulo da página -->
+
+    <ol> <!-- significa que é uma lista ordenada -->
+        <li>Escolha o produto.</li>
+        <li>Veja o preço.</li>
+        <li>Confirme o estoque.</li>
+    </ol>
+
+    <h2>Termos</h2>
+
+    <dl> <!-- significa que é uma lista de definição -->
+        <dt>Drop</dt> <!-- significa que é um termo da lista -->
+        <dd>Diferença de altura do tênis.</dd> <!-- significa que é a definição do termo -->
+
+        <dt>Estoque</dt>
+        <dd>Quantidade disponível.</dd>
+    </dl>
+
+    <h2>Produtos</h2>
+
+    <table width="100%" cellpadding="8" cellspacing="0"> <!-- significa que é uma tabela com width (significa largura), cellpadding (significa preenchimento do celular) e cellspacing (significa espaço entre celulas) -->
+        <tr> <!-- significa que é uma linha da tabela -->
+            <th width="15%">Imagem</th> <!-- significa que é um cabeçalho da tabela com width (significa largura) -->
+            <th width="15%">Categoria</th> <!-- significa que é um cabeçalho da tabela com width (significa largura) -->
+            <th>Produto</th> <!-- significa que é um cabeçalho da tabela -->
+            <th>Preço</th>
+            <th>Descrição</th>
+            <th>Disponibilidade</th>
+        </tr>
+
+        <tr> <!-- significa que é uma linha da tabela -->
+            <td align="center"><img src="images/tenis.png" width="100" alt="Tênis Pro Run"></td> <!-- significa que é uma célula da tabela com align (significa alinhamento) e img (significa imagem) com src (significa fonte), width (significa largura) e alt (significa texto alternativo) -->
+            <td rowspan="2" align="center">Corrida</td> <!-- significa que é uma célula da tabela com rowspan (significa que a célula ocupa duas linhas) e align (significa alinhamento) -->
+            <td>Tênis Pro Run</td>  <!-- significa que é uma célula da tabela -->
+            <td>R$ 350,00</td>
+            <td>Leve e respirável</td>
+            <td class="estoque">Em estoque</td> <!-- significa que é uma célula da tabela com class (significa classe) -->
+        </tr>
+
+        <tr>
+            <td align="center"><img src="images/relogio.png" width="100" alt="Relógio Run X"></td> <!-- significa que é uma célula da tabela com align (significa alinhamento) e img (significa imagem) com src (significa fonte), width (significa largura) e alt (significa texto alternativo) -->
+            <td>Relógio Run X</td>
+            <td>R$ 799,00</td>
+            <td>GPS e monitor cardíaco</td>
+            <td class="estoque">Últimas unidades</td> <!-- significa que é uma célula da tabela com class (significa classe) -->
+        </tr>
+
+        <tr>
+            <td align="center"><img src="images/halteres.png" width="100" alt="Kit de Halteres"></td> <!-- significa que é uma célula da tabela com align (significa alinhamento) e img (significa imagem) com src (significa fonte), width (significa largura) e alt (significa texto alternativo) -->
+            <td rowspan="2" align="center">Academia</td> <!-- significa que é uma célula da tabela com rowspan (significa que a célula ocupa duas linhas) e align (significa alinhamento) -->
+            <td>Kit de Halteres</td>
+            <td>R$ 299,90</td>
+            <td>Peso ajustável</td>
+            <td class="estoque">Em estoque</td> <!-- significa que é uma célula da tabela com class (significa classe) -->
+        </tr>
+
+        <tr>
+            <td align="center"><img src="images/luvas.png" width="100" alt="Luvas de treino"></td> <!-- significa que é uma célula da tabela com align (significa alinhamento) e img (significa imagem) com src (significa fonte), width (significa largura) e alt (significa texto alternativo) -->
+            <td>Luvas</td>
+            <td>R$ 89,90</td>
+            <td>Proteção para treino</td>
+            <td class="estoque">Em estoque</td>
+        </tr>
+
+        
+    </table>
+
+    <h2>Detalhes das Anilhas</h2>
+
+    <table width="100%" cellpadding="8" cellspacing="0"> <!-- significa que é uma tabela com width (significa largura), cellpadding (significa preenchimento do celular) e cellspacing (significa espaço entre celulas) -->
+        <tr> <!-- significa que é uma linha da tabela -->
+            <th>Tipo</th> <!-- significa que é um cabeçalho da tabela -->
+            <th>Quantidade</th>
+            <th>Peso</th>
+            <th>Uso</th>
+        </tr>
+        <tr>
+            <td>Anilhas</td>
+            <td>4 peças</td>
+            <td>2,5 kg</td>
+            <td>Treino leve</td>
+        </tr>
+        <tr>
+            <td>Anilhas</td>
+            <td>4 peças</td>
+            <td>5 kg</td>
+            <td>Treino pesado</td>
+        </tr>
+    </table>
+
+</body>
+</html>
