@@ -1,0 +1,101 @@
+body { /* define a cor de fundo, a cor do texto e a fonte padrão para o corpo da página */
+    margin: 0; /* remove a margem padrão do navegador */
+    padding: 20px; /* adiciona um preenchimento interno de 20 pixels em todos os lados */
+    background-color: beige; /* define a cor de fundo da página como bege */
+    color: black; /* define a cor do texto como preto */
+    font-family: Arial, sans-serif; /* define a fonte padrão como Arial, com fallback para fontes sem serifa */
+}
+
+h1, h2, h3 { /* define estilos para os títulos h1, h2 e h3 */
+    color: rgb(0, 0, 94); /* define a cor do texto dos títulos como azul escuro */
+}
+
+p, li, dd { /* define estilos para parágrafos, itens de lista e descrições de lista */
+    line-height: 1.5; /* define a altura da linha como 1.5 vezes o tamanho da fonte para melhorar a legibilidade */
+}
+
+section { /* define estilos para a tag <section> */
+    width: 90%; /* define a largura da seção como 90% da largura do elemento pai */
+    margin: 30px auto; /* centraliza a seção horizontalmente e adiciona uma margem superior e inferior de 30 pixels */
+}
+
+table { /* define estilos para a tag <table> */
+    width: 100%; /* define a largura da tabela como 100% da largura do elemento pai */
+    border-collapse: collapse; /* remove os espaços entre as bordas das células da tabela */
+    background-color: white;
+}
+
+th, td { /* define estilos para as células de cabeçalho e células de dados da tabela */
+    border: 1px solid #98a8be; /* define a borda das células como uma linha sólida de 1 pixel com cor cinza */
+    padding: 8px; /* adiciona um preenchimento interno de 8 pixels em todas as células */
+}
+
+th { /* define estilos adicionais para as células de cabeçalho da tabela */
+    background-color: #082f49; /* define a cor de fundo das células de cabeçalho como azul escuro */
+    color: white; /* define a cor do texto das células de cabeçalho como branco */
+}
+
+[bgcolor] { /* define estilos para elementos com o atributo "bgcolor" */
+    background-color: #dff3fb; /* define a cor de fundo como azul claro */
+}
+
+font[color] { /* define estilos para elementos <font> com o atributo "color" */
+    color: #082f49; /* define a cor do texto como azul escuro */
+}
+
+form { /* define estilos para a tag <form> */
+    width: 80%; /* define a largura do formulário como 80% da largura do elemento pai */
+    margin: 20px auto; /* centraliza o formulário horizontalmente e adiciona uma margem superior e inferior de 20 pixels */
+}
+
+fieldset { /* define estilos para a tag <fieldset> */
+    margin-bottom: 15px; /* adiciona uma margem inferior de 15 pixels */
+    padding: 15px; /* adiciona um preenchimento interno de 15 pixels em todos os lados */
+    background-color: white; /* define a cor de fundo do fieldset como branco */
+}
+
+label, legend { /* define estilos para as tags <label> e <legend> */
+    color: #082f49; /* define a cor do texto como azul escuro */
+    font-weight: bold; /* define o peso da fonte como negrito */
+}
+
+input, select, textarea { /* define estilos para os elementos de entrada, seleção e área de texto */
+    width: 100%; /* define a largura como 100% do elemento pai */
+    margin: 5px 0 10px; /* adiciona uma margem superior de 5 pixels, margem inferior de 10 pixels e nenhuma margem lateral */
+    padding: 7px; /* adiciona um preenchimento interno de 7 pixels em todos os lados */
+    border: 1px solid #94a3b8; /* define a borda como uma linha sólida de 1 pixel com cor cinza */
+}
+
+input[type="radio"], /* define estilos específicos para os elementos de entrada do tipo "radio" e "checkbox" */
+input[type="checkbox"] { /* define estilos específicos para os elementos de entrada do tipo "radio" e "checkbox" */
+    width: auto; /* redefine a largura como automática para que os elementos de seleção fiquem com tamanho padrão */
+}
+
+button { /* define estilos para a tag <button> */
+    padding: 10px; /* adiciona um preenchimento interno de 10 pixels em todos os lados */
+    border: none; /* remove a borda padrão do botão */
+    background-color: #0b78b5; /* define a cor de fundo do botão como azul */
+    color: white; /* define a cor do texto do botão como branco */
+}
+
+button:hover { /* define estilos para o estado de foco do botão */
+    background-color: #082f49; /* altera a cor de fundo do botão para azul escuro quando o mouse estiver sobre ele */
+}
+
+footer { /* define estilos para a tag <footer> */
+    padding: 15px; /* adiciona um preenchimento interno de 15 pixels em todos os lados */
+    background-color: #091e2d; /* define a cor de fundo do footer como azul escuro */
+    color: white; /* define a cor do texto do footer como branco */
+    text-align: center; /* alinha o texto do footer ao centro */
+}
+
+@media (max-width: 700px) { /* define estilos para telas com largura máxima de 700 pixels (responsivo) */
+    section, form { /* aplica estilos para as tags <section> e <form> */
+        width: 100%; /* redefine a largura como 100% do elemento pai */
+    }
+
+    table { /* aplica estilos para a tag <table> */
+        display: block; /* redefine a exibição da tabela como bloco para permitir rolagem horizontal */
+        overflow-x: auto; /* adiciona rolagem horizontal se o conteúdo da tabela ultrapassar a largura da tela */
+    }
+}
